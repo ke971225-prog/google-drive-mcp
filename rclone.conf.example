@@ -1,0 +1,11 @@
+# Example rclone.conf for Google Drive (do NOT commit real tokens)
+# Generate interactively via:
+#   rclone --config ./rclone.conf config create gdrive drive scope=drive config_is_local=false
+
+[gdrive]
+type = drive
+scope = drive
+# Recommended: use your own Google Cloud OAuth Client ID & Secret to avoid shared rate limits
+client_id = YOUR_GOOGLE_OAUTH_CLIENT_ID
+client_secret = YOUR_GOOGLE_OAUTH_CLIENT_SECRET
+token = {"access_token":"YOUR_ACCESS_TOKEN","token_type":"Bearer","refresh_token":"YOUR_REFRESH_TOKEN","expiry":"2026-01-01T00:00:00Z"}
